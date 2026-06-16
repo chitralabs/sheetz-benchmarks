@@ -22,7 +22,7 @@
 
 | Library | Version | API Style | Read | Write | Annotations | Validation |
 |---------|---------|-----------|:----:|:-----:|:-----------:|:----------:|
-| [**Sheetz**](https://github.com/chitralabs/sheetz) | 1.0.1 | One-liner, annotation-based | Yes | Yes | `@Column` | Built-in |
+| [**Sheetz**](https://github.com/chitralabs/sheetz) | 1.1.0 | One-liner, annotation-based | Yes | Yes | `@Column` | Built-in |
 | [Apache POI](https://poi.apache.org/) | 5.2.5 | Manual cell-level API | Yes | Yes | None | None |
 | [EasyExcel](https://github.com/alibaba/easyexcel) | 4.0.3 | Annotation + listener pattern | Yes | Yes | `@ExcelProperty` | None |
 | [FastExcel](https://github.com/dhatim/fastexcel) | 0.19.0 | Lightweight cell-level API | Yes | Yes | None | None |
