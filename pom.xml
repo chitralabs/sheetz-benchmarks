@@ -15,7 +15,7 @@
     <properties>
         <maven.compiler.release>11</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <sheetz.version>1.0.1</sheetz.version>
+        <sheetz.version>1.1.0</sheetz.version>
         <poi.version>5.2.5</poi.version>
         <easyexcel.version>4.0.3</easyexcel.version>
         <fastexcel.version>0.19.0</fastexcel.version>
